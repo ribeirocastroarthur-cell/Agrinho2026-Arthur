@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultura Sustentável: Alimentando Gerações</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-seedling"></i> AgroSustentável
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#praticas">Práticas</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Alimentando Gerações</h1>
+            <p>Descubra como a agricultura sustentável concilia produtividade com a preservação do nosso planeta.</p>
+            <a href="#sobre" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <div class="section-title">
+            <h2>O que é Agricultura Sustentável?</h2>
+            <div class="line"></div>
+        </div>
+        <div class="sobre-grid">
+            <div class="sobre-text">
+                <p>A agricultura sustentável é uma prática essencial para garantir a produção de alimentos sem comprometer os recursos naturais das futuras gerações. Em um mundo com população crescente e desafios ambientais cada vez mais evidentes, torna-se necessário adotar métodos de cultivo que conciliem produtividade, preservação ambiental e desenvolvimento social.</p>
+                <p>Esse modelo agrícola busca utilizar os recursos naturais de forma responsável, reduzindo o desperdício de água, preservando a fertilidade do solo e minimizando o uso de produtos químicos prejudiciais ao meio ambiente.</p>
+            </div>
+            <div class="sobre-highlight">
+                <blockquote>
+                    "Alimentar gerações não significa apenas produzir mais, mas produzir melhor, respeitando os limites da natureza."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="praticas" class="bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Principais Práticas</h2>
+                <p>Técnicas que ajudam a conservar o solo, reduzir a erosão e aumentar a biodiversidade.</p>
+                <div class="line"></div>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <i class="fa-solid fa-arrows-spin card-icon"></i>
+                    <h3>Rotação de Culturas</h3>
+                    <p>Alternância de espécies vegetais em uma mesma área para melhorar a saúde do solo.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-droplet card-icon"></i>
+                    <h3>Uso Racional da Água</h3>
+                    <p>Sistemas de irrigação eficientes que evitam a escassez e garantem a segurança alimentar.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-bug-slash card-icon"></i>
+                    <h3>Controle Biológico</h3>
+                    <p>Uso de inimigos naturais para o manejo de pragas, reduzindo defensivos químicos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="container">
+        <div class="section-title">
+            <h2>Impactos Positivos</h2>
+            <div class="line"></div>
+        </div>
+        <div class="beneficios-tabs">
+            <div class="tab-buttons">
+                <button class="tab-btn active" onclick="openTab(event, 'economico')">Econômico</button>
+                <button class="tab-btn" onclick="openTab(event, 'social')">Social</button>
+                <button class="tab-btn" onclick="openTab(event, 'climatico')">Climático</button>
+            </div>
+
+            <div id="economico" class="tab-content active-content">
+                <h3>Estabilidade Financeira</h3>
+                <p>Ao diminuir a dependência de insumos caros e melhorar a eficiência dos recursos, os produtores podem reduzir custos e aumentar a rentabilidade de suas atividades, fortalecendo a economia local.</p>
+            </div>
+            <div id="social" class="tab-content">
+                <h3>Valorização Humana</h3>
+                <p>Incentiva condições de trabalho mais justas, valoriza os conhecimentos tradicionais das comunidades rurais e favorece a produção de alimentos saudáveis para toda a população.</p>
+            </div>
+            <div id="climatico" class="tab-content">
+                <h3>Combate às Mudanças Climáticas</h3>
+                <p>A redução da emissão de gases de efeito estufa e técnicas adequadas de manejo ajudam a capturar carbono no solo, diminuindo drasticamente os impactos ambientais.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <p>&copy; 2026 Agricultura Sustentável. Desenvolvido para espalhar consciência.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
